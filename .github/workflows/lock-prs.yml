@@ -1,4 +1,4 @@
-name: Lock pull requests
+dataname: Lock pull requests
 
 on:
   pull_request_target:
